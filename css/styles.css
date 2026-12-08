@@ -59,12 +59,18 @@ a:hover {
 .nav-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.9rem;
+  gap: 0.65rem;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
 }
 
 .nav-links a {
   color: var(--muted);
-  font-size: 0.93rem;
+  font-size: 0.88rem;
   font-weight: 500;
 }
 
